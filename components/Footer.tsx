@@ -1,4 +1,5 @@
 import { MILE } from "@/lib/config";
+import { APP_STORE_URL, CONTACT_URL } from "@/lib/links";
 
 export function Footer({ fetchedAt }: { source?: string | null; fetchedAt: string }) {
   const at = new Date(fetchedAt);
@@ -13,6 +14,12 @@ export function Footer({ fetchedAt }: { source?: string | null; fetchedAt: strin
           <nav className="footer__nav" aria-label="Footer">
             <a href="/lite">Low-data version</a>
             <a href="/pricing">Pricing</a>
+            <a href={APP_STORE_URL} rel="noreferrer">
+              iPhone app
+            </a>
+            <a href={CONTACT_URL} rel="noreferrer">
+              Contact
+            </a>
             <a href="https://wgfd.wyo.gov/fishing-boating" rel="noreferrer">
               Regulations
             </a>

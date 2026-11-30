@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
-import { LegalPage, LEGAL, Mail } from "@/components/legal/LegalPage";
+import { ContactLink, LegalPage, LEGAL, Mail } from "@/components/legal/LegalPage";
 
 export const metadata: Metadata = pageMetadata({
   title: "Privacy Policy",
@@ -229,7 +229,7 @@ const sections = [
     title: "Contact",
     body: (
       <p>
-        Questions or requests: <Mail />. {LEGAL.company}, operating as {LEGAL.brand}.
+        Questions or requests: <Mail />, or use our <ContactLink />. {LEGAL.company}, operating as {LEGAL.brand}.
       </p>
     ),
   },

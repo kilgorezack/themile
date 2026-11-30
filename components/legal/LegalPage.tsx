@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { TopBar } from "../TopBar";
 import { Footer } from "../Footer";
+import { CONTACT_URL } from "@/lib/links";
 
 /** Who runs Milecast and how to reach them. Used by both legal pages. */
 export const LEGAL = {
@@ -61,6 +62,15 @@ export function LegalPage({
       </main>
       <Footer source={null} fetchedAt={new Date(now).toISOString()} />
     </>
+  );
+}
+
+/** The Summit Labs contact page. */
+export function ContactLink() {
+  return (
+    <a href={CONTACT_URL} rel="noreferrer">
+      contact form
+    </a>
   );
 }
 

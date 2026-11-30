@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
-import { LegalPage, LEGAL, Mail } from "@/components/legal/LegalPage";
+import { ContactLink, LegalPage, LEGAL, Mail } from "@/components/legal/LegalPage";
 
 export const metadata: Metadata = pageMetadata({
   title: "End User License Agreement",
@@ -196,7 +196,7 @@ const sections = [
     body: (
       <p>
         Questions, complaints or claims about the App: {LEGAL.company}, operating as {LEGAL.brand}
-        {LEGAL.address ? <>, {LEGAL.address}</> : null}. Email <Mail />.
+        {LEGAL.address ? <>, {LEGAL.address}</> : null}. Email <Mail /> or use our <ContactLink />.
       </p>
     ),
   },

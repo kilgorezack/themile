@@ -9,6 +9,7 @@ const TABS = [
   { id: "conditions", href: "/conditions", label: "Conditions", members: true },
   { id: "dashboard", href: "/dashboard", label: "Dashboard", members: true },
   { id: "map", href: "/map", label: "Map", members: true },
+  { id: "pricing", href: "/pricing", label: "Pricing", members: false },
 ] as const;
 
 export type TabId = (typeof TABS)[number]["id"];

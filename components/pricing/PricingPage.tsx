@@ -5,13 +5,9 @@ import { TopBar } from "../TopBar";
 import { Footer } from "../Footer";
 import { useAuth } from "../auth/AuthProvider";
 import { useNow } from "../hooks";
+import { APP_STORE_URL, ONE_PRICE as PRICE } from "@/lib/links";
 
 type Billing = "yearly" | "monthly";
-
-const PRICE = {
-  monthly: { amount: "$4.99", per: "/month", note: "Billed monthly." },
-  yearly: { amount: "$29.99", per: "/year", note: "About $2.50 a month, billed yearly." },
-} as const;
 
 const FEATURES: { label: string; free: boolean; one: boolean }[] = [
   { label: "Today's read: the call, key readings, best window", free: true, one: true },
@@ -70,7 +66,7 @@ export function PricingPage({ serverNow }: { serverNow: number }) {
 
   return (
     <>
-      <TopBar active={null} now={now} />
+      <TopBar active="pricing" now={now} />
       <main className="wrap pricing">
         <header className="pricing__head">
           <div className="label">Pricing</div>
@@ -160,9 +156,16 @@ export function PricingPage({ serverNow }: { serverNow: number }) {
             <button type="button" className="btn btn--solid plan__cta" onClick={getOne}>
               Get Milecast One
             </button>
+            <a className="plan__app" href={APP_STORE_URL} rel="noreferrer">
+              Or subscribe in the Milecast iPhone app →
+            </a>
             {notice && (
               <p className="plan__soon" role="status">
-                Checkout is coming soon. You&rsquo;re signed in, so we&rsquo;ll be able to let you know the moment it opens.
+                Checkout on the website is coming soon. You can subscribe today in the{" "}
+                <a href={APP_STORE_URL} rel="noreferrer">
+                  Milecast iPhone app
+                </a>
+                .
               </p>
             )}
           </div>

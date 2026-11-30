@@ -20,6 +20,7 @@ import { NextHours } from "../Forecast";
 import { MoonCard } from "../Sky";
 import { RiverMap } from "../RiverMap";
 import { MILE_GEO } from "@/lib/mileGeo";
+import { APP_STORE_URL, ONE_PRICE } from "@/lib/links";
 
 const H = 3600_000;
 const ymdToMs = (ymd: string) => Date.parse(`${ymd}T12:00:00-07:00`);
@@ -265,17 +266,17 @@ export function HomeApp({ conditions, water, serverNow }: { conditions: Conditio
 
         <section aria-label="Go deeper" className="home-deeper">
           <a href="/conditions" className="hcard hcard--pad">
-            <span className="label">Full report</span>
+            <span className="label">Milecast One</span>
             <span className="hdeep">Conditions →</span>
             <span className="hsub">Station history, hydrograph, 7-day forecast, sun &amp; moon, hatches.</span>
           </a>
           <a href="/dashboard" className="hcard hcard--pad">
-            <span className="label">Members</span>
+            <span className="label">Milecast One</span>
             <span className="hdeep">Dashboard →</span>
             <span className="hsub">Every reading on one screen, arranged your way.</span>
           </a>
           <a href="/map" className="hcard hcard--pad">
-            <span className="label">Members</span>
+            <span className="label">Milecast One</span>
             <span className="hdeep">Map →</span>
             <span className="hsub">Seminoe to Alcova, field map or satellite.</span>
           </a>
@@ -284,6 +285,36 @@ export function HomeApp({ conditions, water, serverNow }: { conditions: Conditio
             <span className="hdeep">Low-data page →</span>
             <span className="hsub">Just the essentials, built to load on weak signal.</span>
           </a>
+        </section>
+
+        <section aria-labelledby="home-plans-h" className="hcard hcard--pad home-plans">
+          <div className="home-plans__intro">
+            <span className="label">Plans</span>
+            <h2 id="home-plans-h">
+              Today&rsquo;s read is free. <em>The full report</em> is Milecast One.
+            </h2>
+            <p className="hsub">
+              Free gets you the call for today, the readings that matter right now and the best window to fish. Milecast One adds wind hour by
+              hour, the 7-day forecast, Kortes releases and flow trends, hatches, the dashboard and the maps.
+            </p>
+          </div>
+          <div className="home-plans__buy">
+            <div className="home-plans__price">
+              <span className="num">{ONE_PRICE.yearly.amount}</span>
+              <span className="muted">{ONE_PRICE.yearly.per}</span>
+            </div>
+            <span className="hsub">
+              or {ONE_PRICE.monthly.amount} a month. Also in the Milecast iPhone app.
+            </span>
+            <div className="home-plans__ctas">
+              <a className="btn btn--solid" href="/pricing">
+                See plans
+              </a>
+              <a className="btn" href={APP_STORE_URL} rel="noreferrer">
+                Get the iPhone app
+              </a>
+            </div>
+          </div>
         </section>
       </main>
 

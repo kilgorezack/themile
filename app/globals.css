@@ -3373,3 +3373,76 @@ a.hcard:focus-visible {
   text-transform: uppercase;
   letter-spacing: 0.02em;
 }
+
+/* Home: plans band */
+.home-plans {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: 24px 40px;
+  align-items: center;
+}
+.home-plans__intro {
+  display: grid;
+  gap: 10px;
+}
+.home-plans h2 {
+  font-family: var(--font-display), serif;
+  font-weight: 500;
+  font-size: clamp(24px, 3vw, 32px);
+  line-height: 1.15;
+  margin: 0;
+}
+.home-plans h2 em {
+  color: var(--river);
+}
+.home-plans .hsub {
+  font-size: 14px;
+  line-height: 1.5;
+}
+.home-plans__buy {
+  display: grid;
+  gap: 8px;
+}
+.home-plans__price {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+.home-plans__price .num {
+  font-family: var(--font-display), serif;
+  font-size: 44px;
+  line-height: 1;
+}
+.home-plans__ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+.home-plans__ctas .btn {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  flex: 1 1 auto;
+}
+@media (max-width: 760px) {
+  .home-plans {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Pricing: App Store link under the Milecast One button */
+.plan__app {
+  font-size: 14px;
+  text-align: center;
+  color: inherit;
+  opacity: 0.85;
+}
+.plan__app:hover {
+  opacity: 1;
+}
+.plan__soon a {
+  color: inherit;
+}
