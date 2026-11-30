@@ -7,6 +7,8 @@ import type { Metadata } from "next";
  * (public/og.png) is listed on every page, since a page's openGraph replaces
  * the root's rather than merging with it.
  */
+export const SITE_URL = "https://mile.fish";
+
 export const SHARE_IMAGE = {
   url: "/og.png",
   width: 1200,

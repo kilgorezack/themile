@@ -5,7 +5,8 @@ import { FirebaseInit } from "@/components/FirebaseInit";
 import { AuthProvider } from "@/components/auth/AuthProvider";
 import { SignInDialog } from "@/components/auth/SignInDialog";
 import { ProfileDialog } from "@/components/auth/ProfileDialog";
-import { SHARE_IMAGE } from "@/lib/seo";
+import { SHARE_IMAGE, SITE_URL } from "@/lib/seo";
+import { JsonLd, siteGraph } from "@/lib/structuredData";
 import "./globals.css";
 
 const display = Fraunces({
@@ -17,7 +18,6 @@ const display = Fraunces({
 const body = Public_Sans({ subsets: ["latin"], variable: "--font-body" });
 const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-mono" });
 
-const SITE_URL = "https://mile.fish";
 const DESCRIPTION =
   "Live weather from the Mile, Kortes Dam releases, reservoir levels, forecast wind, solunar windows and hatches for the Miracle Mile of the North Platte River, Wyoming.";
 const SHARE_DESCRIPTION = "Live flows, wind, weather and hatches on the Miracle Mile of the North Platte River, Wyoming.";
@@ -63,6 +63,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${display.variable} ${body.variable} ${mono.variable}`}>
       <body>
+        <JsonLd data={siteGraph} />
         <AuthProvider>
           {children}
           <SignInDialog />

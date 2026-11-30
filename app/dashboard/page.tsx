@@ -10,6 +10,7 @@ export const metadata: Metadata = pageMetadata({
   title: "Dashboard",
   description: "Your Miracle Mile dashboard: wind, flow, weather and fishing windows, arranged the way you fish.",
   path: "/dashboard",
+  index: false,
 });
 
 export default async function Page() {

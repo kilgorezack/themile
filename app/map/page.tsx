@@ -8,6 +8,7 @@ export const metadata: Metadata = pageMetadata({
   title: "Map",
   description: "Field and satellite map of the Miracle Mile, Kortes Dam to Pathfinder, with live conditions.",
   path: "/map",
+  index: false,
 });
 
 export default async function Page({ searchParams }: { searchParams: Promise<{ site?: string }> }) {

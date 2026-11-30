@@ -1,0 +1,36 @@
+# The Mile (Milecast)
+
+> Live fishing conditions for the Miracle Mile of the North Platte River in Carbon County, Wyoming: wind and weather from a station on the Mile, Kortes Dam releases (the flow through the Mile), Seminoe and Pathfinder reservoir levels, the forecast, sun and moon (solunar) windows, and monthly hatches. Run by Summit Labs at https://mile.fish, with an iPhone app called Milecast.
+
+The Miracle Mile is the tailwater stretch of the North Platte River between Kortes Dam and the inlet of Pathfinder Reservoir, about 5,880 ft above sea level, known for large trout. Flows on the Mile are set by releases from Kortes Dam.
+
+## Pages
+
+- [Home](https://mile.fish/): today's read on whether it's worth going, the key readings right now and the best window to fish. Free.
+- [Conditions](https://mile.fish/conditions): the full report: station weather, wind hour by hour, Kortes releases and flow trends, reservoir levels, the 7-day forecast, light and feeding windows, and hatches. Milecast One.
+- [Pricing](https://mile.fish/pricing): plans and prices.
+- [Low-data page](https://mile.fish/lite): the essentials as plain HTML for weak cell signal.
+
+## Plans
+
+- Free: today's read, the readings that matter right now, the best window to fish, and the low-data page. Needs a free account (Google, Apple or email).
+- Milecast One: $29.99 a year or $4.99 a month. Adds the full Conditions report, a customizable dashboard, and a field and satellite map from Seminoe to Alcova.
+
+## iPhone app
+
+- [Milecast on the App Store](https://apps.apple.com/us/app/milecast/id6838152031): the same conditions with alerts for flow changes, calm windows, lightning nearby and the weekend outlook. Milecast One can be bought in the app.
+
+## Data sources
+
+- Weather: a Tempest weather station on the Mile, with Weather Underground and the National Weather Service (api.weather.gov) as fallbacks. Forecast from Tempest or the NWS.
+- Dam releases and reservoir levels: U.S. Bureau of Reclamation (Great Plains Hydromet).
+- River flows: USGS Water Services gauges.
+- Sun and moon times: calculated for the Mile's location.
+
+Readings are provisional and can be wrong or late. Check conditions on site and follow Wyoming Game and Fish regulations: https://wgfd.wyo.gov/fishing-boating
+
+## About
+
+- Operator: Summit Labs, https://www.summitlabs.one
+- Contact: https://www.summitlabs.one/contact.html or support@summitlabs.one
+- [Privacy Policy](https://mile.fish/privacy), [Terms of Service](https://mile.fish/terms), [EULA](https://mile.fish/eula)

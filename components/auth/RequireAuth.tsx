@@ -26,6 +26,11 @@ export function RequireAuth({
     return (
       <div className="gate wrap" aria-busy="true">
         <div className="gate__card gate__card--loading" />
+        {/* the server always renders this state, so this is what search engines read */}
+        <div className="sr-only">
+          <h1>{feature}</h1>
+          <p>{blurb}</p>
+        </div>
       </div>
     );
 

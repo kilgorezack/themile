@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
 import { PricingPage } from "@/components/pricing/PricingPage";
+import { JsonLd, pricingGraph } from "@/lib/structuredData";
 
 export const metadata: Metadata = pageMetadata({
   title: "Pricing",
@@ -9,5 +10,10 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function Page() {
-  return <PricingPage serverNow={Date.now()} />;
+  return (
+    <>
+      <JsonLd data={pricingGraph} />
+      <PricingPage serverNow={Date.now()} />
+    </>
+  );
 }
