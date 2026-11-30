@@ -7,7 +7,7 @@
   --card: #f7f3ea;
   --ink: #1c231f;
   --ink-2: #4a544d;
-  --ink-3: #7a8279;
+  --ink-3: #5a6159; /* passes WCAG AA (4.5:1) on paper, paper-2 and card */
   --rule: #d4cab6;
   --rule-2: #e1d8c6;
 
@@ -3445,4 +3445,230 @@ a.hcard:focus-visible {
 }
 .plan__soon a {
   color: inherit;
+}
+
+/* Guide pages: /report, /flows, /hatches, /guide */
+.guide {
+  padding-top: 104px;
+  padding-bottom: 72px;
+  max-width: 1080px;
+}
+@media (max-width: 640px) {
+  main.guide {
+    padding-top: 132px;
+  }
+}
+.guide__crumbs ol {
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--ink-3);
+}
+.guide__crumbs li + li::before {
+  content: "/";
+  margin-right: 6px;
+}
+.guide__crumbs a {
+  color: var(--ink-2);
+}
+.guide__head {
+  max-width: 760px;
+  display: grid;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+.guide__head h1 {
+  font-size: clamp(36px, 6vw, 60px);
+  line-height: 1.05;
+  margin: 0;
+}
+.guide__head h1 em {
+  color: var(--river);
+}
+.guide__lede p {
+  font-size: 18px;
+  line-height: 1.55;
+  margin: 0;
+  color: var(--ink);
+}
+.guide__updated {
+  margin: 0;
+  font-size: 12px;
+  color: var(--ink-3);
+}
+.guide__body {
+  max-width: 760px;
+}
+.guide__body section {
+  padding: 28px 0;
+  border-top: 1px solid var(--rule);
+  scroll-margin-top: 96px;
+}
+.guide__body h2 {
+  font-size: 26px;
+  margin: 0 0 12px;
+}
+.guide__body h3 {
+  font-size: 17px;
+  margin: 18px 0 6px;
+}
+.guide__body p,
+.guide__body li {
+  font-size: 16px;
+  line-height: 1.6;
+}
+.guide__body p {
+  margin: 0 0 12px;
+}
+.guide__body a {
+  color: var(--river);
+}
+.guide__month h3 {
+  margin-top: 14px;
+}
+.guide__facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin: 16px 0 0;
+}
+.guide__facts > div {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: grid;
+  gap: 4px;
+}
+.guide__facts dt {
+  font-size: 12px;
+  color: var(--ink-3);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.guide__facts dd {
+  margin: 0;
+  font-family: var(--font-display), serif;
+  font-size: 24px;
+}
+.guide__scroll {
+  overflow-x: auto;
+  margin: 12px 0;
+  position: relative; /* keeps .sr-only cells inside the scroller */
+}
+.guide__body table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+}
+.guide__body th,
+.guide__body td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+}
+.guide__body thead th {
+  font-size: 12px;
+  color: var(--ink-3);
+  font-weight: 500;
+}
+.guide__body tr.is-now {
+  background: color-mix(in srgb, var(--river) 10%, transparent);
+}
+.guide__bars {
+  width: 100%;
+  height: 120px;
+  display: block;
+  margin: 8px 0 4px;
+}
+.guide__bars rect {
+  fill: var(--river);
+}
+.guide__hatch {
+  min-width: 720px;
+}
+.guide__hatch tbody th {
+  min-width: 190px;
+  font-weight: 600;
+}
+.guide__hatch tbody th .hsub {
+  display: block;
+  font-weight: 400;
+}
+.guide__hatch td,
+.guide__hatch thead th:not(:first-child) {
+  text-align: center;
+  padding: 6px 2px;
+  min-width: 34px;
+}
+.guide__hatch td::after,
+.guide__legend span::before {
+  content: "";
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  vertical-align: middle;
+  background: var(--river);
+  opacity: 0;
+}
+.guide__hatch .lvl-1::after,
+.guide__legend .lvl-1::before {
+  opacity: 0.25;
+}
+.guide__hatch .lvl-2::after,
+.guide__legend .lvl-2::before {
+  opacity: 0.55;
+}
+.guide__hatch .lvl-3::after,
+.guide__legend .lvl-3::before {
+  opacity: 1;
+}
+.guide__hatch .is-now {
+  background: color-mix(in srgb, var(--river) 8%, transparent);
+}
+.guide__legend span {
+  margin: 0 4px 0 10px;
+}
+.guide__related {
+  margin-top: 40px;
+}
+.guide__related h2 {
+  font-size: 24px;
+  margin: 0 0 14px;
+}
+
+/* Home: "Know the Mile" guide links */
+.home-know {
+  display: grid;
+  gap: 14px;
+}
+.home-know h2 {
+  font-family: var(--font-display), serif;
+  font-weight: 500;
+  font-size: clamp(24px, 3vw, 32px);
+  margin: 0;
+}
+.home-know > p {
+  margin: 0;
+  max-width: 760px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+.footer__guides {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  font-size: 14px;
+  margin-top: 16px;
+}
+.guide__facts dd.hsub {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 13px;
 }

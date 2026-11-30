@@ -20,7 +20,7 @@ import { NextHours } from "../Forecast";
 import { MoonCard } from "../Sky";
 import { RiverMap } from "../RiverMap";
 import { MILE_GEO } from "@/lib/mileGeo";
-import { APP_STORE_URL, ONE_PRICE } from "@/lib/links";
+import { APP_STORE_URL, GUIDES, ONE_PRICE } from "@/lib/links";
 
 const H = 3600_000;
 const ymdToMs = (ymd: string) => Date.parse(`${ymd}T12:00:00-07:00`);
@@ -99,7 +99,10 @@ export function HomeApp({ conditions, water, serverNow }: { conditions: Conditio
               {clock(now)} · Miracle Mile<span className="home-hero__place">, North Platte</span>
             </span>
           </div>
-          <h1>{verdict.headline}</h1>
+          <h1>
+            <span className="sr-only">Miracle Mile fishing conditions: </span>
+            {verdict.headline}
+          </h1>
           <p className="home-hero__lede">
             {verdict.notes[0]}
             {winLabel && (
@@ -285,6 +288,24 @@ export function HomeApp({ conditions, water, serverNow }: { conditions: Conditio
             <span className="hdeep">Low-data page →</span>
             <span className="hsub">Just the essentials, built to load on weak signal.</span>
           </a>
+        </section>
+
+        <section aria-labelledby="home-know-h" className="home-know">
+          <span className="label">Know the Mile</span>
+          <h2 id="home-know-h">Fishing the Miracle Mile, North Platte River</h2>
+          <p>
+            The Miracle Mile is the North Platte&rsquo;s tailwater between Kortes Dam and Pathfinder Reservoir in {MILE.county}: cold, dam-fed
+            water with big rainbows and browns, and wind that decides most days. Start with today&rsquo;s report, check the Kortes release, and
+            match the month&rsquo;s bugs.
+          </p>
+          <div className="home-deeper">
+            {Object.values(GUIDES).map((g) => (
+              <a key={g.href} href={g.href} className="hcard hcard--pad">
+                <span className="hdeep">{g.title} →</span>
+                <span className="hsub">{g.text}</span>
+              </a>
+            ))}
+          </div>
         </section>
 
         <section aria-labelledby="home-plans-h" className="hcard hcard--pad home-plans">

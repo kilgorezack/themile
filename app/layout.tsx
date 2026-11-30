@@ -7,6 +7,7 @@ import { SignInDialog } from "@/components/auth/SignInDialog";
 import { ProfileDialog } from "@/components/auth/ProfileDialog";
 import { SHARE_IMAGE, SITE_URL } from "@/lib/seo";
 import { JsonLd, siteGraph } from "@/lib/structuredData";
+import { APP_STORE_ID } from "@/lib/links";
 import "./globals.css";
 
 const display = Fraunces({
@@ -34,6 +35,8 @@ export const metadata: Metadata = {
   applicationName: "The Mile",
   appleWebApp: { title: "The Mile", statusBarStyle: "black-translucent" },
   formatDetection: { telephone: false },
+  // Safari's Smart App Banner: "Milecast — Open/Get" at the top of the page on iPhone and iPad.
+  itunes: { appId: APP_STORE_ID },
   alternates: { canonical: "/" },
   openGraph: {
     title: "The Mile — Miracle Mile fishing conditions",
@@ -71,7 +74,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </AuthProvider>
         <FirebaseInit />
         {/* Microsoft Clarity analytics */}
-        <Script id="ms-clarity" strategy="afterInteractive">
+        <Script id="ms-clarity" strategy="lazyOnload">
           {`(function(c,l,a,r,i,t,y){
     c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
     t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;

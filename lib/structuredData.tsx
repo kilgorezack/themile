@@ -99,6 +99,34 @@ export const pricingGraph = {
   ],
 };
 
+/** Breadcrumb trail for a page, from Home down. */
+export function breadcrumbs(crumbs: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: `${SITE_URL}${c.path}` })),
+  };
+}
+
+/** A page about the Miracle Mile, part of the site. */
+export function aboutMilePage(path: string, name: string, description: string, extra: object = {}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${SITE_URL}${path}#page`,
+    url: `${SITE_URL}${path}`,
+    name,
+    description,
+    inLanguage: "en-US",
+    isPartOf: { "@id": SITE_ID },
+    about: { "@id": PLACE_ID },
+    publisher: { "@id": ORG_ID },
+    ...extra,
+  };
+}
+
+export const MILE_PLACE = place;
+
 /** Renders a JSON-LD script tag. `<` is escaped so the JSON can't close the tag. */
 export function JsonLd({ data }: { data: object }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;

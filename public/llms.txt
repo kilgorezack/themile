@@ -8,8 +8,19 @@ The Miracle Mile is the tailwater stretch of the North Platte River between Kort
 
 - [Home](https://mile.fish/): today's read on whether it's worth going, the key readings right now and the best window to fish. Free.
 - [Conditions](https://mile.fish/conditions): the full report: station weather, wind hour by hour, Kortes releases and flow trends, reservoir levels, the 7-day forecast, light and feeding windows, and hatches. Milecast One.
+- [Fishing report](https://mile.fish/report): today's Miracle Mile fishing report in plain words, rebuilt from live data every 30 minutes: whether it's worth the drive, wind, the Kortes release, the best window, the 3-day outlook and flies. Free.
+- [Flows](https://mile.fish/flows): today's Kortes Dam release in cfs, the last 30 days, Seminoe and Pathfinder reservoir levels, and what each flow range means for wading. Free.
+- [Hatch chart](https://mile.fish/hatches): Miracle Mile hatches and trout runs month by month, with flies to match. Free.
+- [Miracle Mile guide](https://mile.fish/guide): where the Mile is, getting there, the fish, the seasons, flows, wind, wading safety and regulations. Free.
 - [Pricing](https://mile.fish/pricing): plans and prices.
 - [Low-data page](https://mile.fish/lite): the essentials as plain HTML for weak cell signal.
+
+## Quick facts
+
+- Location: North Platte River, Carbon County, Wyoming, from Kortes Dam down to Pathfinder Reservoir; about 6 river miles at full pool.
+- Fish: rainbow and brown trout, some cutthroat. Rainbows run up from Pathfinder in spring (peak March and April); browns in fall (peak October and November).
+- Flows (Kortes release): about 300 to 800 cfs is comfortable wading; above about 1,500 cfs crossing is out; above 3,000 cfs it's mostly bank fishing.
+- Wind is the deciding factor on most days.
 
 ## Plans
 

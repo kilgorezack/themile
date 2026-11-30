@@ -26,6 +26,13 @@ export function Footer({ fetchedAt }: { source?: string | null; fetchedAt: strin
           </nav>
         </div>
 
+        <nav className="footer__guides" aria-label="Guides">
+          <a href="/report">Miracle Mile fishing report</a>
+          <a href="/flows">Flows today</a>
+          <a href="/hatches">Hatch chart</a>
+          <a href="/guide">Miracle Mile guide</a>
+        </nav>
+
         <div className="footer__bottom">
           <span className="footer__legal">
             <span>
